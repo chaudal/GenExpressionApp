@@ -1,11 +1,3 @@
-
-
-################################################################################################
-###### PACKAGES USED  ---------
-################################################################################################
-
-
-
 #for shiny related packages
 library(shiny)
 library(shinydashboard)
@@ -68,4 +60,3 @@ library(mapdata)
 
 #for interactive questions
 library(shinysurveys)
-
